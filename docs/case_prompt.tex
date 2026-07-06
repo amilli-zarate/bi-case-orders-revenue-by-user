@@ -1,0 +1,151 @@
+\documentclass[11pt]{article}
+
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage[none]{hyphenat}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{hyperref}
+
+\definecolor{headingblue}{HTML}{1F4E79}
+\definecolor{rulegray}{HTML}{D9E2F3}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=headingblue,
+    urlcolor=headingblue
+}
+
+\titleformat{\section}
+  {\large\bfseries\color{headingblue}}
+  {}
+  {0pt}
+  {}
+  [\vspace{2pt}\color{rulegray}\titlerule]
+
+\titleformat{\subsection}
+  {\normalsize\bfseries\color{headingblue}}
+  {}
+  {0pt}
+  {}
+
+\setlist[itemize]{leftmargin=1.2em,itemsep=3pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=1.4em,itemsep=4pt,topsep=4pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\emergencystretch=3em
+
+\begin{document}
+
+\begin{center}
+    {\LARGE \textbf{Practical BI Case Study}}\\[4pt]
+    {\large Weekly Partner Activity and Revenue Analysis}\\[10pt]
+    \color{rulegray}\rule{\textwidth}{0.8pt}
+\end{center}
+
+\section{Context}
+
+You are given two source tables for a partner-order business analysis. Your objective is to transform the raw data into weekly business metrics and propose a dashboard that helps stakeholders understand partner activity, order behavior, and revenue performance over time.
+
+\subsection{Source Tables}
+
+\textbf{Unique Registrations}
+
+Contains partner registration information, including the partner identifier and registration context.
+
+\textbf{Unique Orders}
+
+Contains transactional order information, including order identifiers, order dates, partner identifiers, and order totals.
+
+\section{Assignment}
+
+\subsection{Question 1: Build the WAU Metric}
+
+\textbf{Definition}
+
+Weekly Active Users (WAU) are the unique partners who placed at least one order during each analyzed week.
+
+\textbf{Expected deliverables}
+
+\begin{itemize}
+    \item A result table aggregated by week.
+    \item The formula, SQL logic, or calculation method used to produce the metric.
+    \item A proposed visualization for communicating WAU trends.
+    \item A short explanation of why the visualization is appropriate.
+\end{itemize}
+
+\subsection{Question 2: Build the First Order Metric}
+
+\textbf{Definition}
+
+First Orders are partners whose first historical order occurred during the analyzed week.
+
+\textbf{Expected deliverables}
+
+\begin{itemize}
+    \item A weekly result table showing the number of first-order partners.
+    \item The logic used to identify each partner's first historical order.
+    \item A proposed visualization for tracking first-order activity over time.
+    \item A short interpretation of what this metric indicates about partner acquisition or activation.
+\end{itemize}
+
+\subsection{Question 3: Design a Weekly Dashboard}
+
+Design a dashboard that allows business stakeholders to monitor weekly performance.
+
+\textbf{Required KPIs}
+
+\begin{itemize}
+    \item Revenue
+    \item Number of orders
+    \item Weekly Active Users (WAU)
+    \item Average ticket
+\end{itemize}
+
+\textbf{Expected deliverables}
+
+\begin{itemize}
+    \item A dashboard layout or final dashboard.
+    \item The calculation logic for each KPI.
+    \item A justification for each chart or visual included in the dashboard.
+    \item A brief explanation of how the dashboard should be used for decision-making.
+\end{itemize}
+
+\subsection{Question 4: Design a Partner Lifetime View}
+
+Create a visualization that helps stakeholders understand lifetime partner behavior.
+
+\textbf{Required analysis}
+
+\begin{itemize}
+    \item Total number of orders per partner across their full observed history.
+    \item Total amount spent by each partner across their full observed history.
+\end{itemize}
+
+\textbf{Expected deliverables}
+
+\begin{itemize}
+    \item A partner-level result table.
+    \item A recommended visualization for comparing order frequency and lifetime spend.
+    \item A short explanation of how this view could support segmentation, retention, or account management decisions.
+\end{itemize}
+
+\section{Evaluation Criteria}
+
+Your solution will be reviewed based on:
+
+\begin{itemize}
+    \item Correct metric definitions and calculations.
+    \item Clear data transformation logic.
+    \item Reproducibility of the analytical process.
+    \item Effective dashboard design and visual choices.
+    \item Clarity of business interpretation and communication.
+\end{itemize}
+
+\section{Final Deliverables}
+
+Please provide the analytical tables, formulas or SQL logic, dashboard design, and a short explanation of the business insights supported by your work.
+
+\end{document}
